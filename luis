@@ -1,0 +1,16 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Perfil - Tu Nombre</title> 
+    <link rel="stylesheet" href="../css/styles.css"> 
+</head> 
+<body> 
+    <div class="perfil"> 
+        <h2>Tu Nombre</h2> 
+        <p><strong>Rol:</strong> Frontend Developer</p> 
+        <p><strong>Habilidades:</strong> HTML, CSS, JavaScript</p> 
+        <p><strong>Pasatiempos:</strong> Programación, videojuegos</p> 
+    </div> 
+</body> 
+</html> 
